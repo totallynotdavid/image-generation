@@ -5,7 +5,7 @@
     "": {
       "name": "@totallynotdavid/image-generation",
       "dependencies": {
-        "imagescript": "^3.20.2",
+        "imagescript": "^4.4.1",
       },
       "devDependencies": {
         "@arethetypeswrong/core": "^0.18.5",
@@ -304,7 +304,7 @@
 
     "fsevents": ["fsevents@2.3.3", "", { "os": "darwin" }, "sha512-5xoDfX+fL7faATnagmWPpbFtwh/R77WmMMqqHGS65C3vvB0YHrgF+B1YmZ3441tMj5n63k0212XNoJwzlhffQw=="],
 
-    "imagescript": ["imagescript@3.20.2", "", {}, "sha512-BO5D8bDe9eHMGyIDCrhOIYWganRstRZ60r3aokqgU2Zco3V3gIvYFKMp8jU+RfhkqVMuojVT3Z9ifo4OZGNMeQ=="],
+    "imagescript": ["imagescript@4.4.1", "", {}, "sha512-nX15lqTpFyZmrqt7dDhokeOy65RRAr+ywwMeaS0JEVwBtvpH5Znfo8pwj/QoqLepc5CUVEQPOTz09uo9LwARGw=="],
 
     "js-tokens": ["js-tokens@10.0.0", "", {}, "sha512-lM/UBzQmfJRo9ABXbPWemivdCW8V2G8FHaHdypQaIy523snUjog0W71ayWXTjiR+ixeMyVHN2XcpnTd/liPg/Q=="],
 
