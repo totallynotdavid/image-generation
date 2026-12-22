@@ -46,7 +46,7 @@
     "prepack": "vp pack"
   },
   "dependencies": {
-    "imagescript": "^3.20.2"
+    "imagescript": "^4.4.1"
   },
   "devDependencies": {
     "@arethetypeswrong/core": "^0.18.5",
